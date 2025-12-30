@@ -1,0 +1,28 @@
+#root{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+header, section, footer, article, nav{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section, article{
+    min-height: 20rem;
+    flex-direction: column;
+}
+
+header,footer{
+    height: 3rem;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    list-style: none;
+}
